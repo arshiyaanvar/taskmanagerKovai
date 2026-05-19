@@ -1,0 +1,68 @@
+[
+    {
+        "user": "arshiyaanvar09@gmail.com",
+        "title": "Coding Contest ",
+        "status": "Planned",
+        "priority": "High"
+    },
+    {
+        "user": "arshiyaanvar09@gmail.com",
+        "title": "Writing Novel",
+        "status": "Planned",
+        "priority": "Low"
+    },
+    {
+        "user": "arshiyaanvar09@gmail.com",
+        "title": "Gym ",
+        "status": "Planned",
+        "priority": "Medium"
+    },
+    {
+        "user": "arshiyaanvar09@gmail.com",
+        "title": "Drink water  from bottle",
+        "status": "Planned",
+        "priority": "High"
+    },
+    {
+        "user": "arshiyaanvar09@gmail.com",
+        "title": "Drink water  from bottle",
+        "status": "Planned",
+        "priority": "High"
+    },
+    {
+        "user": "arshiyaanvar09@gmail.com",
+        "title": "Dance class for western",
+        "status": "Planned",
+        "priority": "Medium"
+    },
+    {
+        "user": "arshiyaanvar09@gmail.com",
+        "title": "Sing songs ",
+        "status": "Planned",
+        "priority": "Low"
+    },
+    {
+        "user": "arshiyaanvar09@gmail.com",
+        "title": "Teach ",
+        "status": "Planned",
+        "priority": "Low"
+    },
+    {
+        "user": "arshiya.a2023ai-ds@gmail.com",
+        "title": "Buy vegtables",
+        "status": "Planned",
+        "priority": "High"
+    },
+    {
+        "user": "arshiya.a2023ai-ds@gmail.com",
+        "title": "dance ",
+        "status": "Complete",
+        "priority": "High"
+    },
+    {
+        "user": "arshiya.a2023ai-ds@gmail.com",
+        "title": "sing a song ",
+        "status": "Planned",
+        "priority": "Medium"
+    }
+]
